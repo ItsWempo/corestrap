@@ -38,6 +38,7 @@ namespace Bloxstrap.Models
             PostURL = item.Uri?.AbsoluteUri;
         }
 
+#if DEBUG
         public static List<NewsItem> MakeTestSet()
         {
             const string testImage = "https://images.wondershare.com/filmora/article-images/2021/importance-with-video-walls-1.jpg";
@@ -50,6 +51,7 @@ namespace Bloxstrap.Models
                 new NewsItem("5 Test", DateTimeOffset.Now, testImage, "https://google.com"),
             };
         }
+#endif
     }
 }
 
