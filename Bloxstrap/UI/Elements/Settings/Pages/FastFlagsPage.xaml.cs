@@ -19,6 +19,7 @@ namespace Bloxstrap.UI.Elements.Settings.Pages
         {
             SetupViewModel();
             InitializeComponent();
+            NoticeText.MarkdownText = String.Format(Strings.Menu_FastFlags_Notice, $"{StaticContent.WebsiteBase}/wiki/features/engine-settings/");
         }
 
         private void SetupViewModel()

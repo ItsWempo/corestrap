@@ -760,7 +760,7 @@ Selecting 'No' will ignore this warning and continue installation.</value>
     <value>Allow Corestrap to manage Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>Disabling this will prevent anything configured here from being applied to Roblox.</value>
+    <value>Disable this to prevent anything configured here from being applied to Roblox.</value>
   </data>
   <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
     <value>Anti-aliasing quality (MSAA)</value>
@@ -1378,5 +1378,8 @@ Defaulting to {1}.</value>
   </data>
   <data name="Menu.Bloxstrap.Newsfeed.Title" xml:space="preserve">
     <value>Show Newsfeed</value>
+  </data>
+  <data name="Menu.FastFlags.Notice" xml:space="preserve">
+    <value>These options are volatile and could change or break at any time. [Learn more]({0})</value>
   </data>
 </root>

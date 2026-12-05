@@ -7,6 +7,7 @@ using Markdig.Syntax;
 using Markdig.Syntax.Inlines;
 using Markdig;
 using System.Windows.Media;
+using System.Runtime.CompilerServices;
 
 namespace Bloxstrap.UI.Elements.Controls
 {
@@ -26,6 +27,10 @@ namespace Bloxstrap.UI.Elements.Controls
             DependencyProperty.Register(nameof(MarkdownText), typeof(string), typeof(MarkdownTextBlock),
                 new FrameworkPropertyMetadata(string.Empty, FrameworkPropertyMetadataOptions.AffectsMeasure | FrameworkPropertyMetadataOptions.AffectsRender, OnTextMarkdownChanged));
 
+        public static readonly DependencyProperty LinkColourProperty = 
+            DependencyProperty.Register(nameof(LinkColour), typeof(bool), typeof(MarkdownTextBlock),
+                new FrameworkPropertyMetadata(true, FrameworkPropertyMetadataOptions.AffectsRender));
+
         [Localizability(LocalizationCategory.Text)]
         public string MarkdownText
         {
@@ -33,7 +38,13 @@ namespace Bloxstrap.UI.Elements.Controls
             set => SetValue(MarkdownTextProperty, value);
         }
 
-        private static System.Windows.Documents.Inline? GetWpfInlineFromMarkdownInline(Markdig.Syntax.Inlines.Inline? inline)
+        public bool LinkColour
+        {
+            get => (bool)GetValue(LinkColourProperty);
+            set => SetValue(LinkColourProperty, value);
+        }
+
+        private System.Windows.Documents.Inline? GetWpfInlineFromMarkdownInline(Markdig.Syntax.Inlines.Inline? inline)
         {
             if (inline is LiteralInline literalInline)
             {
@@ -76,11 +87,16 @@ namespace Bloxstrap.UI.Elements.Controls
 
                 if (!string.IsNullOrEmpty(url) && (url.StartsWith("http://") || url.StartsWith("https://")))
                 {
-                    return new Hyperlink(childInline)
+                    var hyperlink = new Hyperlink(childInline)
                     {
                         Command = GlobalViewModel.OpenWebpageCommand,
                         CommandParameter = url
                     };
+
+                    if (!LinkColour)
+                        hyperlink.Foreground = Foreground;
+
+                    return hyperlink;
                 }
 
                 return childInline;
