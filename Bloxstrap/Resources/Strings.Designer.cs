@@ -1460,7 +1460,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to An exception occurred.
+        ///   Looks up a localized string similar to A critical error occurred.
         /// </summary>
         public static string Dialog_Exception_Info_1 {
             get {
@@ -1487,6 +1487,15 @@ namespace Bloxstrap.Resources {
         public static string Dialog_Exception_Info_2_Alt {
             get {
                 return ResourceManager.GetString("Dialog.Exception.Info.2.Alt", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This problem may be addressed in the [Wiki]({0}), check there for a possible solution. If there isn&apos;t and you keep getting this issue, try reinstalling {1}..
+        /// </summary>
+        public static string Dialog_Exception_Info_Maintenance {
+            get {
+                return ResourceManager.GetString("Dialog.Exception.Info.Maintenance", resourceCulture);
             }
         }
         

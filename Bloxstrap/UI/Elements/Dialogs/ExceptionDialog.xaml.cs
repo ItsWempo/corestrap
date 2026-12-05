@@ -8,9 +8,6 @@ using Windows.Win32.Foundation;
 
 namespace Bloxstrap.UI.Elements.Dialogs
 {
-    // hmm... do i use MVVM for this?
-    // this is entirely static, so i think im fine without it, and this way is just so much more efficient
-
     /// <summary>
     /// Interaction logic for ExceptionDialog.xaml
     /// </summary>
@@ -42,7 +39,8 @@ namespace Bloxstrap.UI.Elements.Dialogs
                     issueUrl = $"{repoUrl}/issues/new?template=bug_report.yaml"; // bruh
             }
 
-            string helpMessage = String.Format(Strings.Dialog_Exception_Info_2, StaticContent.HelpURL, issueUrl);
+            // string helpMessage = String.Format(Strings.Dialog_Exception_Info_2, StaticContent.HelpURL, issueUrl);
+            string helpMessage = String.Format(Strings.Dialog_Exception_Info_Maintenance, StaticContent.HelpURL, App.ProjectName);
 
             //if (!App.IsActionBuild && !App.BuildMetadata.Machine.Contains("pizzaboxer", StringComparison.Ordinal))
                 //helpMessage = String.Format(Strings.Dialog_Exception_Info_2_Alt, wikiUrl);
@@ -50,7 +48,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
             HelpMessageMDTextBlock.MarkdownText = helpMessage;
             VersionText.Text = String.Format(Strings.Dialog_Exception_Version, App.Version);
 
-            ReportExceptionButton.Click += (_, _) => Utilities.ShellExecute(issueUrl);
+            // ReportExceptionButton.Click += (_, _) => Utilities.ShellExecute(issueUrl);
 
             LocateLogFileButton.Click += delegate
             {

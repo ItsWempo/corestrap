@@ -286,7 +286,7 @@ Click for more information</value>
     <value>Copy log contents</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>An exception occurred</value>
+    <value>A critical error occurred</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
     <value>This problem may already be addressed in the [Wiki]({0}).
@@ -1381,5 +1381,8 @@ Defaulting to {1}.</value>
   </data>
   <data name="Menu.FastFlags.Notice" xml:space="preserve">
     <value>These options are volatile and could change or break at any time. [Learn more]({0})</value>
+  </data>
+  <data name="Dialog.Exception.Info.Maintenance" xml:space="preserve">
+    <value>This problem may be addressed in the [Wiki]({0}), check there for a possible solution. If there isn't and you keep getting this issue, try reinstalling {1}.</value>
   </data>
 </root>
