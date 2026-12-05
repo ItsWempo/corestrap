@@ -52,7 +52,7 @@ Corestrap uses the [WPF UI](https://github.com/lepoco/wpfui) library for the use
 [shield-repo-releases]: https://img.shields.io/github/downloads/selvoxel/corestrap/latest/total?color=981bfe
 [shield-repo-latest]:   https://img.shields.io/github/v/release/selvoxel/corestrap?color=7a39fb
 
-[shield-crowdin-status]: https://badges.crowdin.net/corestrap/localized.svg
+[shield-crowdin-status]: https://badges.crowdin.net/bloxstrap/localized.svg
 [shield-discord-server]: https://img.shields.io/discord/1099468797410283540?logo=discord&logoColor=white&label=discord&color=4d3dff
 [shield-tenor-meme]:     https://img.shields.io/badge/mom_made-pizza_rolls-orange
 
