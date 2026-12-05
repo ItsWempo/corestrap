@@ -26,11 +26,11 @@
 
 ----
 
-Corestrap is a third-party replacement for the standard Roblox bootstrapper, providing additional useful features and improvements.
+Corestrap (formerly known as Bloxstrap) is a third-party replacement for the standard Roblox bootstrapper, providing additional useful features and improvements.
 
-Useful information:
 - [Frequently Asked Questions](https://corestrap.app/faq)
-- [Wiki](corestrap.app/wiki)
+- [Wiki](https://corestrap.app/wiki)
+- [Help](https://corestrap.app/wiki/help)
 
 ## Download and Install
 
@@ -61,7 +61,7 @@ Corestrap uses the [WPF UI](https://github.com/lepoco/wpfui) library for the use
 [repo-releases]: https://github.com/selvoxel/corestrap/releases
 [repo-latest]:   https://github.com/selvoxel/corestrap/releases/latest
 
-[crowdin-project]: https://crowdin.com/project/corestrap
+[crowdin-project]: https://crowdin.com/project/bloxstrap
 [discord-invite]:  https://discord.gg/nKjV3mGq6R
 [tenor-gif]:       https://media.tenor.com/FIkSGbGycmAAAAAd/manly-roblox.gif
 
