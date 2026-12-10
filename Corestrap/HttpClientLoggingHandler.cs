@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap
+﻿namespace Corestrap
 {
     internal class HttpClientLoggingHandler : MessageProcessingHandler
     {
