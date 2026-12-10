@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace Bloxstrap
+namespace Corestrap
 {
     internal static class Locale
     {
