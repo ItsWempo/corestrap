@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap
+﻿namespace Corestrap
 {
     static class Paths
     {
