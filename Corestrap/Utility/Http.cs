@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Utility
+﻿namespace Corestrap.Utility
 {
     internal static class Http
     {
