@@ -1,6 +1,6 @@
-﻿using Bloxstrap.Enums.FlagPresets;
+﻿using Corestrap.Enums.FlagPresets;
 
-namespace Bloxstrap
+namespace Corestrap
 {
     public class FastFlagManager : JsonManager<Dictionary<string, object>>
     {
