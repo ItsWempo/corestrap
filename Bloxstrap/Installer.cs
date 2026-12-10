@@ -2,7 +2,7 @@
 using System.Windows;
 using System.Windows.Markup;
 
-namespace Bloxstrap
+namespace Corestrap
 {
     internal class Installer
     {
@@ -81,7 +81,7 @@ namespace Bloxstrap
                 uninstallKey.SetValueSafe("UninstallString", $"\"{Paths.Application}\" -uninstall");
             }
 
-            // only register player, for the scenario where the user installs bloxstrap, closes it,
+            // only register player, for the scenario where the user installs corestrap, closes it,
             // and then launches from the website expecting it to work
             // studio can be implicitly registered when it's first launched manually or if its configuration files are present
             WindowsRegistry.RegisterPlayer();
@@ -515,7 +515,7 @@ namespace Bloxstrap
                     }
 
                     string oldDesktopPath = Path.Combine(Paths.Desktop, "Play Roblox.lnk");
-                    string oldStartPath = Path.Combine(Paths.WindowsStartMenu, "Bloxstrap");
+                    string oldStartPath = Path.Combine(Paths.WindowsStartMenu, "Corestrap");
 
                     if (File.Exists(oldDesktopPath))
                         File.Move(oldDesktopPath, DesktopShortcut, true);
@@ -534,7 +534,7 @@ namespace Bloxstrap
                         Shortcut.Create(Paths.Application, "", StartMenuShortcut);
                     }
 
-                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Bloxstrap", false);
+                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Corestrap", false);
 
                     WindowsRegistry.RegisterPlayer();
                 }
