@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap
+﻿namespace Corestrap
 {
     public static class GlobalCache
     {
