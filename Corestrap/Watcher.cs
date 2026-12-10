@@ -1,8 +1,8 @@
-﻿using Bloxstrap.AppData;
-using Bloxstrap.Integrations;
-using Bloxstrap.Models;
+﻿using Corestrap.AppData;
+using Corestrap.Integrations;
+using Corestrap.Models;
 
-namespace Bloxstrap
+namespace Corestrap
 {
     public class Watcher : IDisposable
     {
