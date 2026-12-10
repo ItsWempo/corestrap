@@ -6,7 +6,7 @@ using System.Windows.Threading;
 
 using Microsoft.Win32;
 
-namespace Bloxstrap
+namespace Corestrap
 {
     /// <summary>
     /// Interaction logic for App.xaml
@@ -27,7 +27,7 @@ namespace Bloxstrap
 
         // simple shorthand for extremely frequently used and long string - this goes under HKCU
         // old subkey name is kept for compatibility purposes
-        public const string UninstallKey = $@"Software\Microsoft\Windows\CurrentVersion\Uninstall\Bloxstrap";
+        public const string UninstallKey = $@"Software\Microsoft\Windows\CurrentVersion\Uninstall\Corestrap";
 
         public static LaunchSettings LaunchSettings { get; private set; } = null!;
 
@@ -76,7 +76,7 @@ namespace Bloxstrap
                 if (_webUrl != null)
                     return _webUrl;
 
-                string url = ConstructBloxstrapWebUrl();
+                string url = ConstructCorestrapWebUrl();
                 if (Settings.Loaded) // only cache if settings are done loading
                     _webUrl = url;
                 return url;
@@ -143,7 +143,7 @@ namespace Bloxstrap
             Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
         }
 
-        public static string ConstructBloxstrapWebUrl()
+        public static string ConstructCorestrapWebUrl()
         {
             // dont let user switch web environment if debug mode is not on
             if (Settings.Prop.WebEnvironment == WebEnvironment.Production || !Settings.Prop.DeveloperMode)
